@@ -1,0 +1,88 @@
+[
+  {
+    "fqdn": "venture.co",
+    "tld": ".co",
+    "claimedAt": "2026-11-26T13:43:18.238Z",
+    "certificateId": "HRM-820A2BA7",
+    "status": "Active",
+    "sslStatus": "TLS 1.3 Active",
+    "nameservers": [
+      "ns1.hareem.ai.com",
+      "ns2.hareem.ai.com"
+    ],
+    "dnsRecords": [
+      {
+        "id": "venture.co-a",
+        "type": "A",
+        "host": "@",
+        "value": "76.76.21.21",
+        "ttl": 3600
+      },
+      {
+        "id": "venture.co-cname",
+        "type": "CNAME",
+        "host": "www",
+        "value": "hareem.ai.com",
+        "ttl": 3600
+      },
+      {
+        "id": "venture.co-txt",
+        "type": "TXT",
+        "host": "@",
+        "value": "hareem-ai-verify=venture.co",
+        "ttl": 300
+      }
+    ],
+    "redirectTarget": "https://hareem.ai.com",
+    "siteConfig": {
+      "ownerName": "Domain Owner",
+      "title": "Venture — Official Site",
+      "tagline": "Live free domain hosted on venture.co via hareem.ai.com.",
+      "ctaLabel": "Visit Registry",
+      "ctaUrl": "/"
+    }
+  },
+  {
+    "fqdn": "novashop.hareem.ai",
+    "tld": ".hareem.ai",
+    "claimedAt": "2026-11-26T13:24:16.527Z",
+    "certificateId": "HRM-0999E3F6",
+    "status": "Active",
+    "sslStatus": "TLS 1.3 Active",
+    "nameservers": [
+      "ns1.hareem.ai.com",
+      "ns2.hareem.ai.com"
+    ],
+    "dnsRecords": [
+      {
+        "id": "novashop.hareem.ai-a",
+        "type": "A",
+        "host": "@",
+        "value": "76.76.21.21",
+        "ttl": 3600
+      },
+      {
+        "id": "novashop.hareem.ai-cname",
+        "type": "CNAME",
+        "host": "www",
+        "value": "hareem.ai.com",
+        "ttl": 3600
+      },
+      {
+        "id": "novashop.hareem.ai-txt",
+        "type": "TXT",
+        "host": "@",
+        "value": "hareem-ai-verify=novashop.hareem.ai",
+        "ttl": 300
+      }
+    ],
+    "redirectTarget": "https://hareem.ai.com",
+    "siteConfig": {
+      "ownerName": "Domain Owner",
+      "title": "Novashop — Official Site",
+      "tagline": "Live free domain hosted on novashop.hareem.ai via hareem.ai.com.",
+      "ctaLabel": "Visit Registry",
+      "ctaUrl": "/"
+    }
+  }
+]
